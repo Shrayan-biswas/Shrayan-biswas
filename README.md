@@ -247,21 +247,33 @@ Version Control  Git & GitHub
 
 ---
 
+<!--AUTO:START-->
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shrayan-biswas&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&icon_color=00D9FF&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrayan-biswas&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=C9D1D9" height="165" alt="Most used languages"/>
+  <img src="./assets/stats.svg" alt="GitHub stats"/>
+  <img src="./assets/languages.svg" alt="Languages used"/>
+  <img src="./assets/streak.svg" alt="Contribution streak"/>
+  <img src="./assets/activity.svg" alt="Last 30 days"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shrayan-biswas&theme=dark&hide_border=true&background=0D1117&ring=00FF41&fire=00D9FF&currStreakLabel=00FF41" width="80%" alt="GitHub streak"/>
-</p>
+### 🧩 Frameworks detected in my work
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shrayan-biswas&bg_color=0D1117&color=00FF41&line=00D9FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/>
-</p>
+`Flask` `Gemini API` `Next.js` `Pandas` `React` `Streamlit` `Tailwind CSS` `TypeScript`
 
+### 🕒 Recently updated public projects
+
+- [Multimodel_ChatBot](https://github.com/Shrayan-biswas/Multimodel_ChatBot): No description yet
+- [Auto_Analysis_Generator](https://github.com/Shrayan-biswas/Auto_Analysis_Generator): No description yet
+- [PyVAPT](https://github.com/Shrayan-biswas/PyVAPT): No description yet
+- [VAShield](https://github.com/Shrayan-biswas/VAShield): No description yet
+- [Book-management-system-MySQL](https://github.com/Shrayan-biswas/Book-management-system-MySQL): No description yet
+- [Customer-churn-prediction](https://github.com/Shrayan-biswas/Customer-churn-prediction): No description yet
+
+🔒 Plus 3 other private project(s).
+
+<sub>Auto-updated on 28 Dec 2026</sub>
+<!--AUTO:END-->
 ---
 
 ## 🧪 Current Lab
