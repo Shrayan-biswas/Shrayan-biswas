@@ -578,24 +578,56 @@ Version Control  Git & GitHub
 ## 📈 GitHub Activity
 
 <p align="center">
-  <img src="./assets/stats.svg" alt="GitHub stats"/>
-  <img src="./assets/languages.svg" alt="Languages used"/>
-  <img src="./assets/streak.svg" alt="Contribution streak"/>
-  <img src="./assets/activity.svg" alt="Last 30 days"/>
+  <img src="./assets/stats.svg" alt="GitHub stats" width="49%"/>
+  <img src="./assets/languages.svg" alt="Languages used" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="./assets/streak.svg" alt="Contribution streak" width="99%"/>
+</p>
+
+<p align="center">
+  <img src="./assets/activity.svg" alt="Last 30 days" width="99%"/>
 </p>
 
 ### 🧩 Frameworks detected in my work
 
-`Flask` `Gemini API` `Next.js` `Pandas` `React` `Streamlit` `Tailwind CSS` `TypeScript`
+<p align="center"><img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logoColor=00FF41" alt="Flask"/> <img src="https://img.shields.io/badge/Gemini_API-0D1117?style=for-the-badge&logoColor=00FF41" alt="Gemini API"/> <img src="https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logoColor=00FF41" alt="Next.js"/> <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logoColor=00FF41" alt="Pandas"/> <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logoColor=00FF41" alt="React"/> <img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logoColor=00FF41" alt="Streamlit"/> <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logoColor=00FF41" alt="Tailwind CSS"/> <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logoColor=00FF41" alt="TypeScript"/></p>
 
 ### 🕒 Recently updated public projects
 
-- [Multimodel_ChatBot](https://github.com/Shrayan-biswas/Multimodel_ChatBot): No description yet
-- [Auto_Analysis_Generator](https://github.com/Shrayan-biswas/Auto_Analysis_Generator): No description yet
-- [PyVAPT](https://github.com/Shrayan-biswas/PyVAPT): No description yet
-- [VAShield](https://github.com/Shrayan-biswas/VAShield): No description yet
-- [Book-management-system-MySQL](https://github.com/Shrayan-biswas/Book-management-system-MySQL): No description yet
-- [Customer-churn-prediction](https://github.com/Shrayan-biswas/Customer-churn-prediction): No description yet
+<table>
+<tr>
+<td width="50%" valign="top"><b>📁 Multimodel_ChatBot</b><br/>A Streamlit-based multimodal chat application that brings several hosted AI providers and locally hosted Ollama models into one clean interface.<br/><sub>Gemini API · Streamlit</sub><br/><a href="https://github.com/Shrayan-biswas/Multimodel_ChatBot">Repository</a></td>
+<td width="50%" valign="top"><b>📁 Auto_Analysis_Generator</b><br/>Insight Studio is a Streamlit app for turning spreadsheets and business documents into evidence-based analysis, a themed HTML dashboard, and downloadable reports.<br/><sub>Pandas · Streamlit</sub><br/><a href="https://github.com/Shrayan-biswas/Auto_Analysis_Generator">Repository</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>📁 PyVAPT</b><br/>A single-file Flask app that automates the non-intrusive parts of a 12-phase website vulnerability assessment workflow: reconnaissance, attack-surface mapping,…<br/><sub>Flask</sub><br/><a href="https://github.com/Shrayan-biswas/PyVAPT">Repository</a></td>
+<td width="50%" valign="top"><b>📁 VAShield</b><br/>A real, working implementation of the architecture in Security_Integration_Roadmap.md.<br/><sub>Python · HTML · C</sub><br/><a href="https://github.com/Shrayan-biswas/VAShield">Repository</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>📁 Book-management-system-MySQL</b><br/>A relational database project for managing a library&#x27;s books, authors, categories, members, and borrowing activity.<br/><sub></sub><br/><a href="https://github.com/Shrayan-biswas/Book-management-system-MySQL">Repository</a></td>
+<td width="50%" valign="top"><b>📁 Customer-churn-prediction</b><br/>An end-to-end Machine Learning application that predicts customer churn using Python, Pandas, Scikit-learn, and Streamlit.<br/><sub>Pandas · Streamlit</sub><br/><a href="https://github.com/Shrayan-biswas/Customer-churn-prediction">Repository</a></td>
+</tr>
+</table>
+
+<details><summary><b>More projects (5)</b></summary>
+
+<table>
+<tr>
+<td width="50%" valign="top"><b>📁 Tata-Sales-Report-Dashboard-PowerBI</b><br/>This project explores a Tata Motors vehicle-sales dataset using Power BI Desktop.<br/><sub></sub><br/><a href="https://github.com/Shrayan-biswas/Tata-Sales-Report-Dashboard-PowerBI">Repository</a></td>
+<td width="50%" valign="top"><b>📁 REST-API-Security-Lab</b><br/>The goal is to build a controlled environment for exploring authentication, authorization, input validation, and other API security concepts.<br/><sub></sub><br/><a href="https://github.com/Shrayan-biswas/REST-API-Security-Lab">Repository</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>📁 DroidShield_APK_VTest</b><br/>Client Injection Testing for APK Security<br/><sub>Java</sub><br/><a href="https://github.com/Shrayan-biswas/DroidShield_APK_VTest">Repository</a></td>
+<td width="50%" valign="top"><b>📁 mobile_shop_crud</b><br/>A simple command-line Mobile Shop Management System built with Python.<br/><sub>Python</sub><br/><a href="https://github.com/Shrayan-biswas/mobile_shop_crud">Repository</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><b>📁 Tata-Sales-Report-Dashboard-Advance-Excell</b><br/>Advance Excel Dashboard<br/><sub></sub><br/><a href="https://github.com/Shrayan-biswas/Tata-Sales-Report-Dashboard-Advance-Excell">Repository</a></td>
+</tr>
+</table>
+
+</details>
 
 🔒 Plus 3 other private project(s).
 
